@@ -1,0 +1,57 @@
+body {
+    font-family: Arial;
+    transition: 0.3s;
+}
+
+.dark {
+    background: #111;
+    color: white;
+}
+
+.header {
+    background: linear-gradient(45deg, crimson, purple);
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#search {
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+.card {
+    margin: 15px;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+button {
+    margin-top: 5px;
+    padding: 5px 10px;
+    border: none;
+    background: crimson;
+    color: white;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: black;
+}
+
+.cart {
+    background: white;
+    color: crimson;
+    padding: 5px 10px;
+    border-radius: 10px;
+}   
